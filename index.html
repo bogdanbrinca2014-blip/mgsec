@@ -1,1 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>New tab</title>
+  <style>
+    * { box-sizing: border-box; }
 
+    body {
+      margin: 0;
+      height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #2a2a2c;
+      color: #fff;
+      font-family: sans-serif;
+    }
+
+    .box {
+      width: min(520px, 90vw);
+    }
+
+    input {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 999px;
+      border: 3px solid transparent;
+      background:
+        linear-gradient(#12090b, #12090b) padding-box,
+        linear-gradient(90deg, #ff2a3c, #ff9900, #ffee00, #00e676, #00b0ff, #d500f9) border-box;
+      color: #fff;
+      font-size: 16px;
+      outline: none;
+      box-shadow: 0 0 24px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <form class="box" action="https://www.google.com/search" method="get">
+    <input type="text" name="q" placeholder="Caută pe Google" autofocus/>
+  </form>
+</body>
+</html>
